@@ -9,10 +9,19 @@ import org.springframework.kafka.config.TopicBuilder;
 public class KafkaConfig {
 
     public static final String TOPIC = "goodfight-topic";
+    public static final String USER_REGISTERED_TOPIC = "user-registered";
 
     @Bean
     public NewTopic goodfightTopic() {
         return TopicBuilder.name(TOPIC)
+                .partitions(3)
+                .replicas(1)
+                .build();
+    }
+
+    @Bean
+    public NewTopic userRegisteredTopic() {
+        return TopicBuilder.name(USER_REGISTERED_TOPIC)
                 .partitions(3)
                 .replicas(1)
                 .build();

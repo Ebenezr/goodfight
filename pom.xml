@@ -63,6 +63,7 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-kafka</artifactId>
         </dependency>
+
     </dependencies>
 
     <build>
